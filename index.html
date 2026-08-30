@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1mQoVI_7_cIeaGaWLOL9RtkE5iVj33z_sz7j4zsLzfw&s=10" />
+    <link rel="stylesheet" href="style.css">
+    <title>FireWorks Animation</title>
+  </head>
+  <body>  
+    <canvas id="canvas"></canvas>
+    <div class="block-audio">
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp1.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp1.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp1.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp2.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp2.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp2.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp3.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp3.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp3.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp4.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp4.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp4.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp5.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp5.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp5.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp6.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp6.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp6.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp7.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp7.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp7.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp8.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp8.mp3" controls="controls"></audio>
+      <audio class="exp" src="http://static.dar-studio.com/codepen/audio/firework/exp8.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch1.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch1.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch2.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch2.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch3.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch3.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch4.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch4.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch5.mp3" controls="controls"></audio>
+      <audio class="launch" src="http://static.dar-studio.com/codepen/audio/firework/launch5.mp3" controls="controls"></audio>
+    </div>
+    
+    <script src="script1.js"></script>
+    <script src="script.js"></script>
+  </body>
+ <!-- ============================================================
+     İMZA WATERMARK — Variant 3: HOLOQRAFİK NAKLEYKA
+     "Səid Məmmədrzayev"
+     Bu bloku istənilən layihənin sonuna (</body>-dan əvvəl) yapışdır.
+     Mövqeyi dəyişmək üçün aşağıdakı POSITION dəyərini dəyiş:
+     "top-left" | "top-right" | "bottom-left" | "bottom-right" |
+     "top-center" | "bottom-center"
+     ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  #saidImza {
+    position: fixed;
+    z-index: 999999;
+    pointer-events: none;
+    user-select: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    background: #111018;
+    transform: rotate(-3deg);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.5);
+  }
+
+  #saidImza::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    padding: 1.5px;
+    background: conic-gradient(from 0deg, #ff8a5c, #ffd35c, #6cf0c2, #5cc8ff, #b98bff, #ff8a5c);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: saidHue 5s linear infinite;
+  }
+
+  @keyframes saidHue {
+    to { filter: hue-rotate(360deg); }
+  }
+
+  #saidImza .line {
+    position: relative;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: clamp(0.85rem, 0.75rem + 0.4vw, 1rem);
+    letter-spacing: 0.2px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  #saidImza .cursor {
+    color: #ffd35c;
+    animation: saidBlink 0.8s steps(1) infinite;
+  }
+
+  @keyframes saidBlink {
+    50% { opacity: 0; }
+  }
+
+  /* ---- Mövqe variantları ---- */
+  #saidImza.top-left      { top: 14px;    left: 14px; }
+  #saidImza.top-right     { top: 14px;    right: 14px; }
+  #saidImza.bottom-left   { bottom: 14px; left: 14px; }
+  #saidImza.bottom-right  { bottom: 14px; right: 14px; }
+  #saidImza.top-center    { top: 14px;    left: 50%; transform: translateX(-50%) rotate(-3deg); }
+  #saidImza.bottom-center { bottom: 14px; left: 50%; transform: translateX(-50%) rotate(-3deg); }
+</style>
+
+<div id="saidImza" class="bottom-right">
+  <span class="line"><span class="text"></span><span class="cursor">_</span></span>
+</div>
+
+<script>
+(function () {
+  var POSITION = "bottom-right"; // top-left | top-right | bottom-left | bottom-right | top-center | bottom-center
+  var TEXT = "Səid Məmmədrzayev";
+  var TYPE_SPEED = 110;
+  var DELETE_SPEED = 60;
+  var PAUSE_FULL = 1400;
+  var PAUSE_EMPTY = 500;
+
+  var el = document.getElementById("saidImza");
+  el.classList.add(POSITION);
+  var textEl = el.querySelector(".text");
+
+  var i = 0, deleting = false;
+
+  function tick() {
+    if (!deleting) {
+      i++;
+      textEl.textContent = TEXT.slice(0, i);
+      if (i === TEXT.length) {
+        deleting = true;
+        return setTimeout(tick, PAUSE_FULL);
+      }
+      setTimeout(tick, TYPE_SPEED);
+    } else {
+      i--;
+      textEl.textContent = TEXT.slice(0, i);
+      if (i === 0) {
+        deleting = false;
+        return setTimeout(tick, PAUSE_EMPTY);
+      }
+      setTimeout(tick, DELETE_SPEED);
+    }
+  }
+
+  tick();
+})();
+</script>
+
+</html>
